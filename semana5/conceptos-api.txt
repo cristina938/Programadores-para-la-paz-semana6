@@ -1,0 +1,5 @@
+1. ¿Qué hace esta ruta?
+La ruta POST /reporte recibe datos que el cliente envía en formato JSON. Toma el valor del campo "mensaje" que viene en el cuerpo de la solicitud y responde con un JSON confirmando que el reporte fue recibido, mostrando el mismo mensaje que se envió.
+
+2. ¿Para qué podría servir en una aplicación comunitaria?
+Serviría para que los vecinos envíen reportes de problemas a la junta de vecinos o municipalidad. Por ejemplo: reportar un poste caído, basura acumulada, huecos en la calle, o solicitar una reunión comunitaria. El servidor recibe el reporte y lo guarda para que las autoridades lo atiendan.
