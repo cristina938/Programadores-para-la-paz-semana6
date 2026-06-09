@@ -1,0 +1,5 @@
+Datos enviados:
+{"nombre": "Maria", "mensaje": "Hola comunidad"}
+
+Respuesta del servidor:
+{"estado":"Datos recibidos","nombre":"Maria","mensaje":"Hola comunidad"}

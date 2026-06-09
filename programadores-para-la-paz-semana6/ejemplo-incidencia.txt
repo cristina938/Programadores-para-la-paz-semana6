@@ -1,0 +1,4 @@
+{
+  "tipo": "Alumbrado público dañado",
+  "descripcion": "La lámpara de la esquina no enciende hace 3 días"
+}
